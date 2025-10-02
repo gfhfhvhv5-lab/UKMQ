@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Lapak UMKM </string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="lipsum_paragraph"> Untuk\nmemenuhi kebutuhan\npermintaan yang semakin\nmeningkat dan perkembangan\nzaman serta mempertahankan loyal\ncustomer maka kami akan\nmelakukan diversifikasi produk yaitu\npembuatan masker batik massal\ndengan margin keuntungan Rp 3 000\nper produk dan dengan jumlah rata\nrata penjualan yang diekspektasikan\nyaitu 3000 pcs per hari </string>
+    <string-array name="category_item">
+        <item>-</item>
+        <item>Food and Baverages</item>
+        <item>Fashion</item>
+    </string-array>
+    <string name="prompt_kategori">-</string>
+    <string name="placeholder_umkm_name">Nama UMKM</string>
+</resources>

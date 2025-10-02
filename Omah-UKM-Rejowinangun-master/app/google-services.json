@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "254175301062",
+    "firebase_url": "https://appumkm-63793-default-rtdb.firebaseio.com",
+    "project_id": "appumkm-63793",
+    "storage_bucket": "appumkm-63793.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:254175301062:android:11c690a2e8e4e5414cb6c7",
+        "android_client_info": {
+          "package_name": "com.example.aplikasiumkm"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCEjOPqVBfag1W67qSez8kAWStRfcRpTec"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:254175301062:android:947b3f4ebabae44e4cb6c7",
+        "android_client_info": {
+          "package_name": "com.toharifqi.um.ukmq"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCEjOPqVBfag1W67qSez8kAWStRfcRpTec"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

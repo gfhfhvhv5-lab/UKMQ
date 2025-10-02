@@ -1,0 +1,415 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".ProductDetailActivity">
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        android:id="@+id/fab_back_button"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="start"
+        android:adjustViewBounds="false"
+        android:background="@color/white"
+        android:layout_margin="18dp"
+        android:cropToPadding="false"
+        android:scaleType="centerCrop"
+        app:srcCompat="@drawable/ic_baseline_arrow_back_orange"
+        app:tint="@null"
+        app:backgroundTint="@color/white"
+        app:fabSize="normal" />
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:overScrollMode="never"
+            android:scrollbars="none"
+            android:padding="28dp">
+            <LinearLayout
+                android:layout_marginTop="70dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+                    <ImageView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        app:srcCompat="@drawable/ic_receipt_long_24dp"/>
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Detail Penawaran Produk"
+                        android:textStyle="bold"
+                        android:layout_marginLeft="8dp"
+                        android:textColor="@color/colorBlack"
+                        android:textSize="18sp"/>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/layout_seller_info"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:clickable="true"
+                    android:foreground="?android:attr/selectableItemBackground"
+                    android:focusable="true"
+                    android:onClick="toProfil"
+                    android:layout_marginVertical="20dp"
+                    android:orientation="horizontal">
+                    <de.hdodenhof.circleimageview.CircleImageView
+                        android:id="@+id/image_seller_profile"
+                        android:layout_width="80dp"
+                        android:layout_height="80dp"
+                        android:src="@drawable/profile_placeholder"
+                        android:scaleType="centerCrop" />
+                    <LinearLayout
+                        android:layout_marginLeft="8dp"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:id="@+id/text_seller_name"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            tools:text="Nama Penjual"
+                            android:textColor="@color/colorBlack"
+                            android:textSize="24sp" />
+
+                        <TextView
+                            android:id="@+id/text_seller_city"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            tools:text="Kota Penjual"
+                            android:textSize="14sp"/>
+                    </LinearLayout>
+                </LinearLayout>
+
+                <androidx.cardview.widget.CardView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    app:cardCornerRadius="8dp"
+                    app:cardUseCompatPadding="true">
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:background="@color/yellowPale"
+                        android:orientation="vertical"
+                        android:padding="18dp">
+                        <TextView
+                            android:id="@+id/text_product_detail_name"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:textSize="18sp"
+                            android:layout_marginBottom="8dp"
+                            android:textColor="@color/colorBlack"
+                            tools:text="Nama Produk Detail"/>
+                        <TextView
+                            android:id="@+id/text_product_detail_description"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:textSize="16sp"
+                            tools:text="@string/lipsum_paragraph"/>
+                    </LinearLayout>
+
+                </androidx.cardview.widget.CardView>
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="18dp"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+                    <ImageView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        app:srcCompat="@drawable/ic_baseline_monetization_on_orange"/>
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Metode Pembayaran"
+                        android:textStyle="bold"
+                        android:layout_marginLeft="8dp"
+                        android:textColor="@color/colorBlack"
+                        android:textSize="18sp"/>
+                </LinearLayout>
+
+                <androidx.cardview.widget.CardView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    app:cardCornerRadius="8dp"
+                    android:layout_marginTop="8dp"
+                    app:cardUseCompatPadding="true">
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:background="@color/white"
+                        android:orientation="vertical"
+                        android:padding="18dp">
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="E - WALLET" />
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Pembayaran terhubung langsung dengan akun e-wallet kamu"
+                            android:textSize="10sp" />
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal">
+                            <RadioGroup
+                                android:id="@+id/radiogroup_ewallet"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:orientation="vertical">
+                                <RadioButton
+                                    android:id="@+id/radio_gopay"
+                                    android:layout_width="32dp"
+                                    android:layout_height="wrap_content" />
+                                <RadioButton
+                                    android:id="@+id/radio_ovo"
+                                    android:layout_width="32dp"
+                                    android:layout_height="wrap_content" />
+                            </RadioGroup>
+                            <LinearLayout
+                                android:layout_width="wrap_content"
+                                android:layout_height="match_parent"
+                                android:gravity="center_vertical"
+                                android:orientation="vertical">
+                                <ImageView
+                                    android:layout_width="80dp"
+                                    android:layout_height="30dp"
+                                    android:layout_marginBottom="9dp"
+                                    android:src="@drawable/gopay_ic" />
+                                <ImageView
+                                    android:layout_width="61dp"
+                                    android:layout_height="30dp"
+                                    android:layout_marginTop="9dp"
+                                    android:src="@drawable/ovo_ic" />
+                            </LinearLayout>
+                        </LinearLayout>
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+
+                <androidx.cardview.widget.CardView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    app:cardCornerRadius="8dp"
+                    android:layout_marginTop="8dp"
+                    app:cardUseCompatPadding="true">
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:background="@color/white"
+                        android:orientation="vertical"
+                        android:padding="18dp">
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="TRANSFER VIRTUAL ACCOUNT"/>
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Dengan kode unik, semua jadi cepat"
+                            android:textSize="10sp"/>
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal">
+                            <RadioGroup
+                                android:id="@+id/radiogroup_va"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:orientation="vertical">
+                                <RadioButton
+                                    android:id="@+id/radio_bca_va"
+                                    android:layout_width="32dp"
+                                    android:layout_height="wrap_content" />
+                                <RadioButton
+                                    android:id="@+id/radio_bni_va"
+                                    android:layout_width="32dp"
+                                    android:layout_height="wrap_content" />
+                                <RadioButton
+                                    android:id="@+id/radio_mandiri_va"
+                                    android:layout_width="32dp"
+                                    android:layout_height="wrap_content" />
+                                <RadioButton
+                                    android:id="@+id/radio_bri_va"
+                                    android:layout_width="32dp"
+                                    android:layout_height="wrap_content" />
+                            </RadioGroup>
+                            <LinearLayout
+                                android:layout_width="wrap_content"
+                                android:layout_height="match_parent"
+                                android:gravity="center_vertical"
+                                android:orientation="vertical">
+                                <ImageView
+                                    android:layout_width="80dp"
+                                    android:layout_height="30dp"
+                                    android:layout_marginVertical="9dp"
+                                    android:src="@drawable/bca_ic" />
+                                <ImageView
+                                    android:layout_width="80dp"
+                                    android:layout_height="30dp"
+                                    android:layout_marginVertical="9dp"
+                                    android:src="@drawable/bni_ic" />
+                                <ImageView
+                                    android:layout_width="90dp"
+                                    android:layout_height="30dp"
+                                    android:layout_marginVertical="9dp"
+                                    android:src="@drawable/mandiri_ic" />
+                                <ImageView
+                                    android:layout_width="90dp"
+                                    android:layout_height="30dp"
+                                    android:layout_marginVertical="9dp"
+                                    android:src="@drawable/bri_ic" />
+                            </LinearLayout>
+                        </LinearLayout>
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+
+                <androidx.cardview.widget.CardView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    app:cardCornerRadius="8dp"
+                    android:layout_marginTop="8dp"
+                    app:cardUseCompatPadding="true">
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:background="@color/white"
+                        android:orientation="vertical"
+                        android:padding="18dp">
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="MINIMARKET"/>
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Transaksi bisa diselesaikan langsung di cabang terdekat"
+                            android:textSize="10sp"/>
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal">
+                            <RadioGroup
+                                android:id="@+id/radiogroup_minimarket"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:orientation="vertical">
+                                <RadioButton
+                                    android:id="@+id/radio_alfamart"
+                                    android:layout_width="32dp"
+                                    android:layout_height="wrap_content" />
+                                <RadioButton
+                                    android:id="@+id/radio_indomaret"
+                                    android:layout_width="32dp"
+                                    android:layout_height="wrap_content" />
+                            </RadioGroup>
+                            <LinearLayout
+                                android:layout_width="wrap_content"
+                                android:layout_height="match_parent"
+                                android:gravity="center_vertical"
+                                android:orientation="vertical">
+                                <LinearLayout
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:gravity="center_vertical"
+                                    android:layout_marginBottom="9dp"
+                                    android:orientation="horizontal">
+                                    <ImageView
+                                        android:layout_width="50dp"
+                                        android:layout_height="20dp"
+                                        android:src="@drawable/alfamart_ic" />
+                                    <ImageView
+                                        android:layout_width="89dp"
+                                        android:layout_height="20dp"
+                                        android:src="@drawable/alfamidi_ic" />
+                                    <ImageView
+                                        android:layout_width="89dp"
+                                        android:layout_height="20dp"
+                                        android:src="@drawable/lawson_ic" />
+                                </LinearLayout>
+                                <ImageView
+                                    android:layout_width="48dp"
+                                    android:layout_height="20dp"
+                                    android:layout_marginTop="9dp"
+                                    android:src="@drawable/indomaret_ic" />
+                            </LinearLayout>
+                        </LinearLayout>
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="200dp"/>
+
+            </LinearLayout>
+        </ScrollView>
+        <LinearLayout
+            android:layout_alignParentBottom="true"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="30dp"
+                android:background="@drawable/shadow_product" />
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@color/white"
+                android:padding="18dp"
+                android:orientation="horizontal">
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+                    <TextView
+                        android:id="@+id/text_total_price_label"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Total Harga"
+                        android:textSize="18sp"
+                        android:textStyle="bold"/>
+                    <TextView
+                        android:id="@+id/text_product_detail_price"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        tools:text="Rp 50.000"
+                        android:textColor="@color/colorGreen" 
+                        android:textSize="28dp"
+                        android:textStyle="bold"/>
+                </LinearLayout>
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="right"
+                    android:orientation="vertical">
+                    <Button
+                        android:id="@+id/button_buy_now"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:paddingVertical="18dp"
+                        android:paddingHorizontal="28dp"
+                        android:gravity="center"
+                        android:onClick="toCheckOut"
+                        android:layout_marginTop="8dp"
+                        android:textSize="14sp"
+                        android:text="Bayar Disini" />
+                </LinearLayout>
+            </LinearLayout>
+
+        </LinearLayout>
+    </RelativeLayout>
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

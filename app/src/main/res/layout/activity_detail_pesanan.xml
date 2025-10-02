@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        tools:context=".DetailPesananActivity">
+
+        <androidx.appcompat.widget.Toolbar
+            android:id="@+id/toolbar_detail_pesanan"
+            android:layout_width="0dp"
+            android:layout_height="?attr/actionBarSize"
+            android:background="?attr/colorPrimary"
+            android:theme="@style/ThemeOverlay.AppCompat.Dark.ActionBar"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/text_detail_order_id_label"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginTop="16dp"
+            android:text="Order ID:"
+            android:textStyle="bold"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/toolbar_detail_pesanan" />
+
+        <TextView
+            android:id="@+id/text_detail_order_id_value"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:layout_marginEnd="16dp"
+            tools:text="-M123XYZ"
+            app:layout_constraintStart_toEndOf="@+id/text_detail_order_id_label"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="@+id/text_detail_order_id_label" />
+
+        <!-- Similar setup for other TextViews -->
+        <TextView
+            android:id="@+id/text_detail_buyer_name_label"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Nama Pembeli:"
+            android:textStyle="bold"
+            app:layout_constraintStart_toStartOf="@+id/text_detail_order_id_label"
+            app:layout_constraintTop_toBottomOf="@+id/text_detail_order_id_value" />
+
+        <TextView
+            android:id="@+id/text_detail_buyer_name_value"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            tools:text="Nama Pengguna"
+            app:layout_constraintStart_toEndOf="@+id/text_detail_buyer_name_label"
+            app:layout_constraintEnd_toEndOf="@+id/text_detail_order_id_value"
+            app:layout_constraintTop_toTopOf="@+id/text_detail_buyer_name_label" />
+
+        <TextView
+            android:id="@+id/text_detail_order_date_label"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Tanggal Pesan:"
+            android:textStyle="bold"
+            app:layout_constraintStart_toStartOf="@+id/text_detail_buyer_name_label"
+            app:layout_constraintTop_toBottomOf="@+id/text_detail_buyer_name_value" />
+
+        <TextView
+            android:id="@+id/text_detail_order_date_value"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            tools:text="01 Jan 2024"
+            app:layout_constraintStart_toEndOf="@+id/text_detail_order_date_label"
+            app:layout_constraintEnd_toEndOf="@+id/text_detail_buyer_name_value"
+            app:layout_constraintTop_toTopOf="@+id/text_detail_order_date_label" />
+
+        <TextView
+            android:id="@+id/text_detail_total_price_label"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Total Harga:"
+            android:textStyle="bold"
+            app:layout_constraintStart_toStartOf="@+id/text_detail_order_date_label"
+            app:layout_constraintTop_toBottomOf="@+id/text_detail_order_date_value" />
+
+        <TextView
+            android:id="@+id/text_detail_total_price_value"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            tools:text="Rp 100.000"
+            app:layout_constraintStart_toEndOf="@+id/text_detail_total_price_label"
+            app:layout_constraintEnd_toEndOf="@+id/text_detail_order_date_value"
+            app:layout_constraintTop_toTopOf="@+id/text_detail_total_price_label" />
+
+        <TextView
+            android:id="@+id/text_detail_order_status_label"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Status Pesanan:"
+            android:textStyle="bold"
+            app:layout_constraintStart_toStartOf="@+id/text_detail_total_price_label"
+            app:layout_constraintTop_toBottomOf="@+id/text_detail_total_price_value" />
+
+        <TextView
+            android:id="@+id/text_detail_order_status_value"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            tools:text="Dikirim"
+            app:layout_constraintStart_toEndOf="@+id/text_detail_order_status_label"
+            app:layout_constraintEnd_toEndOf="@+id/text_detail_total_price_value"
+            app:layout_constraintTop_toTopOf="@+id/text_detail_order_status_label" />
+
+        <View
+            android:id="@+id/divider"
+            android:layout_width="0dp"
+            android:layout_height="1dp"
+            android:layout_marginTop="16dp"
+            android:background="?android:attr/listDivider"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/text_detail_order_status_value" />
+
+        <TextView
+            android:id="@+id/text_ordered_items_label"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Item yang Dipesan:"
+            android:textStyle="bold"
+            app:layout_constraintStart_toStartOf="@+id/text_detail_order_id_label"
+            app:layout_constraintTop_toBottomOf="@id/divider" />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recycler_view_ordered_items"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_marginTop="8dp"
+            app:layout_constraintBottom_toTopOf="@+id/btn_pesanan_diterima"
+            app:layout_constraintEnd_toEndOf="@+id/text_detail_order_id_value"
+            app:layout_constraintStart_toStartOf="@+id/text_ordered_items_label"
+            app:layout_constraintTop_toBottomOf="@+id/text_ordered_items_label"
+            tools:listitem="@layout/item_order_detail" />
+
+        <Button
+            android:id="@+id/btn_pesanan_diterima"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp"
+            android:layout_marginBottom="16dp"
+            android:text="Pesanan Diterima"
+            android:visibility="gone" 
+            tools:visibility="visible"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</ScrollView>
