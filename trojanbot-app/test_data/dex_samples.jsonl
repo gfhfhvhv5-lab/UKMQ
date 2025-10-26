@@ -1,0 +1,3 @@
+{"token_address":"So1anaABC123","chain":"solana","pair":"TKN/USDC","tx_hash":"0xadd1","base_amount":1000,"quote_amount":1000,"timestamp":"2025-10-25T11:59:58Z","raw_metadata":{"pool_owner":"So1anaOwner"}}
+{"token_address":"So1anaMeme1","chain":"solana","pair":"MEME/USDC","tx_hash":"0xadd2","base_amount":10,"quote_amount":5,"timestamp":"2025-10-25T12:05:10Z","raw_metadata":{"pool_owner":"So1anaOwner2"}}
+{"token_address":"EthToken123","chain":"ethereum","pair":"ETK/WETH","tx_hash":"0xadd3","base_amount":500,"quote_amount":2.5,"timestamp":"2025-10-25T12:10:00Z","raw_metadata":{"pool_owner":"0xEthOwner"}}

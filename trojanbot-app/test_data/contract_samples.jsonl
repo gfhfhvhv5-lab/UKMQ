@@ -1,0 +1,3 @@
+{"contract_address":"So1anaABC123","bytecode_summary":"has_mint_function,owner_can_burn","recent_txs":[{"tx_hash":"0xtx1","method":"mint","from":"So1anaOwner","timestamp":"2025-10-25T11:58:00Z"}],"timestamp":"2025-10-25T12:01:00Z"}
+{"contract_address":"So1anaMeme1","bytecode_summary":"standard_spl_token","recent_txs":[{"tx_hash":"0xtx2","method":"addLiquidity","from":"So1anaLP","timestamp":"2025-10-25T12:04:00Z"}],"timestamp":"2025-10-25T12:06:00Z"}
+{"contract_address":"EthToken123","bytecode_summary":"erc20_standard,no_mint_after_deploy","recent_txs":[{"tx_hash":"0xtx3","method":"transfer","from":"0xUser1","to":"0xUser2","timestamp":"2025-10-25T12:09:00Z"}],"timestamp":"2025-10-25T12:11:00Z"}
